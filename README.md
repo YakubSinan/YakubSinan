@@ -1,9 +1,14 @@
-I study software and read history.
-Both are mostly about people ignoring the documentation.
-Currently curious about:
- **Fintech**,**Data & AI**,**Business & IT** 
+<p>
+  I study software and read history.<br>
+  Both are mostly about people ignoring the documentation.
+</p>
 
-📍 Istanbul, unless there's a mountain nearby.
+<p>
+  Currently curious about:<br>
+  <b>Fintech</b>, <b>Data &amp; AI</b>, <b>Business &amp; IT</b>
+</p>
+
+<p>📍Istanbul, unless there's a mountain nearby.</p>
 
 ### Connect with me:
 <p align="left">
