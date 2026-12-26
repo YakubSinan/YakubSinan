@@ -1,12 +1,9 @@
-```ts
-const yakub = {
-  location: "Istanbul",
-  studies: "Software Engineering",
-  curiousAbout: ["fintech", "data", "how businesses really work"],
-  offline: ["piano", "trekking", "history"],
-  currentStatus: "it works, now finding out why",
-};
-```
+I study software and read history.
+Both are mostly about people ignoring the documentation.
+Currently curious about:
+ **Fintech**,**Data & AI**,**Business & IT** 
+
+📍 Istanbul, unless there's a mountain nearby.
 
 ### Connect with me:
 <p align="left">
