@@ -1,6 +1,12 @@
-## Hi, I am Yakub Sinan!
-
-I am a passionate developer interested in building modern and interactive applications. Currently, I'm diving deep into modern web development and scalable infrastructures to not only write code, but also understand how it is securely and efficiently operated.
+```ts
+const yakub = {
+  location: "Istanbul",
+  studies: "Software Engineering",
+  curiousAbout: ["fintech", "data", "how businesses really work"],
+  offline: ["piano", "trekking", "history"],
+  currentStatus: "it works, now finding out why",
+};
+```
 
 ### Connect with me:
 <p align="left">
